@@ -1,0 +1,11 @@
+tenure_months,monthly_charge,data_usage_gb,support_tickets_90d,late_payments_12m,contract_type,internet_service,autopay_enabled,expected_churn_label
+2,129.0,55.0,5,3,Month-to-month,Fiber,No,1
+68,49.0,24.0,0,0,Two-year,DSL,Yes,0
+8,115.0,72.0,4,2,Month-to-month,Fiber,No,1
+54,62.0,18.0,1,0,One-year,DSL,Yes,0
+14,98.0,46.0,3,1,Month-to-month,DSL,No,1
+72,39.0,12.0,0,0,Two-year,None,Yes,0
+30,89.0,35.0,2,1,One-year,Fiber,Yes,0
+5,45.0,10.0,1,0,Month-to-month,DSL,Yes,0
+45,125.0,95.0,4,2,One-year,Fiber,No,0
+20,70.0,28.0,0,0,Two-year,DSL,Yes,0
